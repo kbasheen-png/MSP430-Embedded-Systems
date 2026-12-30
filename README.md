@@ -1,23 +1,26 @@
 # MSP430 Embedded Systems
 
-Academic microcontroller coursework and learning portfolio.
+**Digital and Programmable Systems 2 – Glasgow Caledonian University**
 
-## Areas studied
+## Interactive LCD application – embedded C coursework
 
-- GPIO configuration and digital input/output
-- Timer_A operation and interrupt handling
-- PWM generation and duty-cycle calculations
-- UART communication and parity
-- SPI and I2C communication concepts
-- LCD graphics and pixel-level control
-- Low-power modes and assembly-language fundamentals
+Extended supplied starter code for the MSP430F5438A using Code Composer Studio:
 
-## Engineering focus
+- Configured an additional GPIO input through P2DIR, P2REN, P2OUT and P2IN.
+- Used register-level bitwise operations and bidirectional paddle input.
+- Added finite-state machine movement transitions and collision-detection logic.
+- Worked with provided hardware abstraction libraries and LCD graphics.
 
-Understanding how firmware interacts directly with hardware registers, peripherals and timing constraints. The aim is to develop confidence in low-level embedded programming and systematic debugging.
+## Coursework concepts
+
+Timer_A, PWM, interrupts, UART, SPI and I2C concepts, low-power modes, embedded C and assembly fundamentals.
+
+## Verification and limitations
+
+Source comparison with the starter project confirms the listed changes. The uploaded version contains unfinished movement states and unresolved right-wall logic; a successful complete build or hardware demonstration has not been established.
 
 ## Repository status
 
-Documentation-only coursework entry. No university lab solutions or source files are currently published. Future original examples should include clear build instructions, expected behaviour and test evidence.
+Documentation-only portfolio entry. University starter code, lab solutions and Texas Instruments example source are not republished. Future original exercises may include build instructions and verified test evidence.
 
 [Back to engineering portfolio](https://github.com/kbasheen-png)
